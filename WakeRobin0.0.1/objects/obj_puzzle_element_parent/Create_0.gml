@@ -1,6 +1,5 @@
 event_inherited()
-
-var _frame = obj_puzzle_frame;
+_frame = instance_find(obj_puzzle_frame, 0);
 
 
 
