@@ -17,3 +17,4 @@ for (var i = 0; i < array_length(InvAnims); i++){
 display_set_gui_size(1366, 769);
 
 
+
