@@ -41,6 +41,7 @@
     {"id":{"name":"obj_menubutton_play","path":"objects/obj_menubutton_play/obj_menubutton_play.yy",},},
     {"id":{"name":"obj_menubutton_quit","path":"objects/obj_menubutton_quit/obj_menubutton_quit.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_quest_checker","path":"objects/obj_quest_checker/obj_quest_checker.yy",},},
     {"id":{"name":"obj_test_complete_btn","path":"objects/obj_test_complete_btn/obj_test_complete_btn.yy",},},
     {"id":{"name":"obj_test_complete_parent","path":"objects/obj_test_complete_parent/obj_test_complete_parent.yy",},},
     {"id":{"name":"rm_gameplay_room","path":"rooms/rm_gameplay_room/rm_gameplay_room.yy",},},
