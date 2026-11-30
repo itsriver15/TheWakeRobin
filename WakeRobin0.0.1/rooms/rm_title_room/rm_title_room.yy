@@ -6,10 +6,13 @@
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_6B94D627","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_77C485D7","path":"rooms/rm_title_room/rm_title_room.yy",},
     {"name":"inst_9C96BB3","path":"rooms/rm_title_room/rm_title_room.yy",},
     {"name":"inst_25A09080","path":"rooms/rm_title_room/rm_title_room.yy",},
+    {"name":"inst_ECEBCDA","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_2190F6B5","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_2097FFCD","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_28C63A7D","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
