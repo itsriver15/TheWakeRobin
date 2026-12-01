@@ -1,5 +1,4 @@
 event_inherited();
-event_inherited();
 
 digit_one = "";
 digit_two = "";
