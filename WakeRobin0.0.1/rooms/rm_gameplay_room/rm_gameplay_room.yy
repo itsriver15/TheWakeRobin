@@ -16,11 +16,8 @@
     {"name":"inst_79515551","path":"rooms/rm_gameplay_room/rm_gameplay_room.yy",},
     {"name":"inst_283B264C","path":"rooms/rm_gameplay_room/rm_gameplay_room.yy",},
     {"name":"inst_371A8EC3","path":"rooms/rm_gameplay_room/rm_gameplay_room.yy",},
-    {"name":"inst_28C63A7D","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_2097FFCD","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_ECEBCDA","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_2190F6B5","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_614F8F4D","path":"rooms/rm_gameplay_room/rm_gameplay_room.yy",},
+    {"name":"inst_421BE8A","path":"rooms/rm_gameplay_room/rm_gameplay_room.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -37,6 +34,7 @@
         {"$GMRInstance":"v4","%Name":"inst_283B264C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_283B264C","objectId":{"name":"InventoryObject","path":"objects/InventoryObject/InventoryObject.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":512.0,},
         {"$GMRInstance":"v4","%Name":"inst_371A8EC3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_371A8EC3","objectId":{"name":"obj_keyObject","path":"objects/obj_keyObject/obj_keyObject.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":576.0,"y":640.0,},
         {"$GMRInstance":"v4","%Name":"inst_614F8F4D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_614F8F4D","objectId":{"name":"obj_quest_checker","path":"objects/obj_quest_checker/obj_quest_checker.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1312.0,"y":448.0,},
+        {"$GMRInstance":"v4","%Name":"inst_421BE8A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_421BE8A","objectId":{"name":"obj_npc_parent","path":"objects/obj_npc_parent/obj_npc_parent.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1792.0,"y":384.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"BaseEnvironment","depth":200,"effectEnabled":true,"effectType":"none","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"BaseEnvironment","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":72,"SerialiseWidth":189,"TileCompressedData":[
           -67,2,-24,4,-165,2,-24,4,-164,2,-25,4,-10,2,-53,5,-101,2,-26,4,-9,2,-53,5,-101,2,-26,4,-9,2,-53,5,-100,

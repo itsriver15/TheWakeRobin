@@ -6,8 +6,8 @@
   "name":"obj_CharInteractable",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"npcs",
+    "path":"folders/Objects/npcs.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -2,7 +2,7 @@ if (keyboard_check_pressed(ord("I"))) {             //I is the inventory button
 inventoryOpen = !inventoryOpen;                     // makes whatever value it is currently become the opposite.  True to false, false to true
 } 
 
-if (keyboard_check_pressed(vk_space)) {
+/*if (keyboard_check_pressed(vk_space)) {
 	var keyObject = instance_find(obj_keyObject, 0);       //creates blueprint of the key object that will be placed into the inventory
 	
 	if (keyObject != noone) {                          //if key object does exist then it will be added to the inventory by 1
@@ -28,4 +28,4 @@ for (var i = 0; i < array_length(Inventory); i++) {        //The temp function t
             show_debug_message("Player has the key!");     //Warning, will continue to print message endlessly 
         }
     }
-} 
+} */
