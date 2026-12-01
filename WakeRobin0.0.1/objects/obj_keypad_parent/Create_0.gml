@@ -1,15 +1,63 @@
-event_inherited()
+event_inherited();
+event_inherited();
 
-//will have a string based variable that will contain the input code and be added to using
-//something like "string(num1) + string(num2) + string(num3) +string(num4)" to ensure it concatenates
+digit_one = "";
+digit_two = "";
+digit_three = "";
+digit_four = "";
+trackedDigit = 1;
 
-//will have a variable that the child will assign as their value
+real_digit_one = "9";
+real_digit_two = "7";
+real_digit_three = "4";
+real_digit_four = "1";
 
-//a function that will check if the code matches "9741"
+function setAnswerDigit(_number) {
+	switch (trackedDigit) {
+		case 1: digit_one = _number; trackedDigit++; break;
+		case 2: digit_two = _number; trackedDigit++; break;
+		case 3: digit_three = _number; trackedDigit++; break;
+		case 4: digit_four = _number; trackedDigit++; break;
+		default: show_debug_message("incorrect index")
+		resetCode();
+		break;
+	}
+show_debug_message(
+    "Instance " + string(id) +
+    " | Digits: " + digit_one + digit_two + digit_three + digit_four +
+    " | Next slot: " + string(trackedDigit)
+);
 
-//an index variable that tracks the digit being entered
+if (trackedDigit == 5) {
+    checkCode();
+}
+}
+
+
+
+
+function checkCode() {
+	if (digit_one == real_digit_one && digit_two == real_digit_two && digit_three == real_digit_three && digit_four == real_digit_four) {
+		Correct();
+		
+	} else {
+		Incorrect();
+		trackedDigit = 1;
+	}
+}
+
+
+
+function resetCode () {
+		trackedDigit = 1;
+		digit_one = "";
+		digit_two = "";
+		digit_three = "";
+		digit_four = "";
+}
 
 //still need to make: a delete button, an enter button, and a screen that shows the code
+
 
 //delete button removes the last digit in the code variable, and removes one from the tracker index
 
