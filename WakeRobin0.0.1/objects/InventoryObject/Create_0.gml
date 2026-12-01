@@ -3,7 +3,7 @@ InvWidth = 3;
 InvHeight = 3;
 InvTotal = InvWidth * InvHeight;
 InvPadding = sprite_get_width(InvSlot) + 3;       //Spacing between the slots   
-selectedSlot = -1;
+
 Inventory = array_create(InvTotal, -1);        //The inventory
 InvAnims = array_create(InvTotal, -1);
 

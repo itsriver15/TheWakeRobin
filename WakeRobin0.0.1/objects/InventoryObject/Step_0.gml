@@ -1,66 +1,31 @@
-if (keyboard_check_pressed(ord("I")))
-{
-    inventoryOpen = !inventoryOpen;
+if (keyboard_check_pressed(ord("I"))) {             //I is the inventory button
+inventoryOpen = !inventoryOpen;                     // makes whatever value it is currently become the opposite.  True to false, false to true
+} 
+
+if (keyboard_check_pressed(vk_space)) {
+	var keyObject = instance_find(obj_keyObject, 0);       //creates blueprint of the key object that will be placed into the inventory
 	
-	//Deselecting Item when closing Inventory
-	if (!inventoryOpen)
-	{
-		selectedSlot = -1;
+	if (keyObject != noone) {                          //if key object does exist then it will be added to the inventory by 1
+		inv_add(Inventory, keyObject.Key, 1);
+	
 	}
 }
-{
-	//using similar logic from Draw Gui event, the mouse can select an item to be used
-    var mx = device_mouse_x_to_gui(0);
-    var my = device_mouse_y_to_gui(0);
 
-    for (var i = 0; i < array_length(Inventory); i++)
-    {
-        var xx = 683 - ((InvWidth - 1) * InvPadding)/2
-            + (i mod InvWidth) * InvPadding;
-
-        var yy = 384 - ((InvHeight - 1) * InvPadding)/2
-            + (i div InvWidth) * InvPadding;
-
-        var sw = sprite_get_width(InvSlot);
-        var sh = sprite_get_height(InvSlot);
-
-        var left = xx - sprite_get_xoffset(InvSlot);
-        var top = yy - sprite_get_yoffset(InvSlot);
-        var right = left + sw;
-        var bottom = top + sh;
-
-        if (point_in_rectangle(mx, my, left, top, right, bottom))
-        {
-            // Only select slots containing an item
-            if (Inventory[i] != -1)
-            {
-                // Clicking the selected item again deselects it
-                if (selectedSlot == i)
-                {
-                    selectedSlot = -1;
-                }
-                else
-                {
-                    selectedSlot = i;
-                }
-            }
-            else
-            {
-                selectedSlot = -1;
-            }
-
-            break;
-        }
-    }
+if (keyboard_check_pressed(ord("R"))) {                   // Removes an object by one
+	var keyObject = instance_find(obj_keyObject, 0);
+	
+	if (keyObject != noone) {
+		inv_remove(Inventory, keyObject.Key, 1);
+	
+	}
 }
 
-//for (var i = 0; i < array_length(Inventory); i++)
-//{
-//    if (Inventory[i] != -1)
-//    {
-//        if (Inventory[i][0].Id == 1)
-//        {
-//            show_debug_message("Player has the key!");
-//        }
-//    }
-//}
+
+
+for (var i = 0; i < array_length(Inventory); i++) {        //The temp function that when active will release a comment into the command line if it goes through the list and finds the item by its id. 
+    if Inventory[i] != -1 {
+        if Inventory[i][0].Id == 1 {
+            show_debug_message("Player has the key!");     //Warning, will continue to print message endlessly 
+        }
+    }
+} 
