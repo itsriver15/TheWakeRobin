@@ -6,6 +6,6 @@ function mark_as_complete( complete_Condition) {
 	show_debug_message("Puzzle complete");
     if (complete_Condition && !done) {
         done = true;
-        layer_set_visible(layer_name, false);
+        layer_destroy(layer_name)
     }
 }
