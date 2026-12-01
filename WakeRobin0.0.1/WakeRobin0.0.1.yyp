@@ -65,7 +65,6 @@
     {"id":{"name":"obj_puzzle_frame","path":"objects/obj_puzzle_frame/obj_puzzle_frame.yy",},},
     {"id":{"name":"obj_quest_checker","path":"objects/obj_quest_checker/obj_quest_checker.yy",},},
     {"id":{"name":"obj_test_complete_btn","path":"objects/obj_test_complete_btn/obj_test_complete_btn.yy",},},
-    {"id":{"name":"obj_test_complete_parent","path":"objects/obj_test_complete_parent/obj_test_complete_parent.yy",},},
     {"id":{"name":"obj_testLockNPC","path":"objects/obj_testLockNPC/obj_testLockNPC.yy",},},
     {"id":{"name":"rm_gameplay_room","path":"rooms/rm_gameplay_room/rm_gameplay_room.yy",},},
     {"id":{"name":"rm_title_room","path":"rooms/rm_title_room/rm_title_room.yy",},},
