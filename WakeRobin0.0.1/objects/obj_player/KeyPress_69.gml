@@ -1,50 +1,18 @@
-
-// Determine interaction direction
-var dx = 0;
-var dy = 0;
-
-if (currentFacing == playerDirection.Right)
+//show_debug_message("E key pressed")
+// Calls script for interacting with objects
+with (obj_Interactable)
 {
-    dx = 40;
-}
-else if (currentFacing == playerDirection.Left)
-{
-    dx = -40;
-}
-else if (currentFacing == playerDirection.Up)
-{
-    dy = -40;
-}
-else if (currentFacing == playerDirection.Down)
-{
-    dy = 40;
-}
-// Invisible line sticks out from the player, detecting if obj_Interactable is in front of the player
-var ItemCheck = collision_line(
-    x, y,
-    x + dx, y + dy,
-    obj_Interactable,
-    false,
-    true
-);
-// If the line detects that it's no longer in front of nothing, run item interaction script
-if (ItemCheck != noone)
-{
-    scr_ObjectInteraction(ItemCheck);
-}
-else
-{
-    // Same deal, just now checking for an NPC if an item isn't detected
-    var CharCheck = collision_line(
-        x, y,
-        x + dx, y + dy,
-        obj_CharInteractable,
-        false,
-        true
-    );
-
-    if (CharCheck != noone)
+    if (collision_line(obj_player.x,obj_player.y,obj_player.x + lengthdir_x(40, obj_player.direction),obj_player.y + lengthdir_y(40, obj_player.direction),id,false,false))
     {
-        scr_CharacterInteraction(CharCheck);
+        scr_ObjectInteraction();
+    }
+}
+
+// Calls the script for interacting with NPCs
+with (obj_CharInteractable)
+{
+    if (collision_line(obj_player.x,obj_player.y,obj_player.x + lengthdir_x(40, obj_player.direction),obj_player.y + lengthdir_y(40, obj_player.direction),id,false,false))
+    {
+        scr_CharacterInteraction();
     }
 }
