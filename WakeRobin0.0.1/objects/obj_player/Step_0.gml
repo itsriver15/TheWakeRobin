@@ -1,5 +1,5 @@
 // Movement
-
+show_debug_message(variable_instance_exists(id, "leftKey"));
 
 if (keyboard_check(leftKey))
 {

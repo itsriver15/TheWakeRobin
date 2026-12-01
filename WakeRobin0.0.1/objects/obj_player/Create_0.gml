@@ -1,4 +1,5 @@
 // Initialize player parameters
+show_debug_message("Player Create Event ran!");
 
 PlayerHP = 3;
 PlayerSpeed = 10;
