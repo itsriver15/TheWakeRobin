@@ -21,21 +21,43 @@ for(var i = 0; i< array_length(Inventory); i++)
     var top = yy - sprite_get_yoffset(InvSlot) * sizeMod;
     var right = left + sw * sizeMod;
     var bottom = top + sh * sizeMod;
+	var selected = (i == selectedSlot);
 
-    if point_in_rectangle(mx, my, left, top, right, bottom)   //If your mouse is hovering over a slot     
-    {
-        hover = true;  //Confirms you are hovering over a slot
-        draw_sprite_ext(InvSlot, 0, xx, yy, 1*sizeMod, 1*sizeMod, 0, c_white, 1);
-        InvAnims[i].Size = lerp(InvAnims[i].Size, 1.1, .2);
+	if (point_in_rectangle(mx, my, left, top, right, bottom))
+	{
+	    hover = true;
+
+		draw_sprite_ext(InvSlot, 0, xx, yy, 1*sizeMod, 1*sizeMod, 0, c_white, 1);
+
+		InvAnims[i].Size = lerp(InvAnims[i].Size, 1.1, .2);
+	}else{
+		draw_sprite_ext(InvSlot, 1, xx, yy, 1*sizeMod, 1*sizeMod, 0, c_white, 1);
+
+	    InvAnims[i].Size = lerp(InvAnims[i].Size, 1, .1);
+	}
+
+// Visually identify the selected item
+if (selected)
+{
+    draw_set_color(c_yellow);
+    draw_rectangle(left, top, right, bottom, true);
+    draw_set_color(c_white);
+}
+
+    //if point_in_rectangle(mx, my, left, top, right, bottom)   //If your mouse is hovering over a slot     
+    //{
+    //    hover = true;  //Confirms you are hovering over a slot
+    //    draw_sprite_ext(InvSlot, 0, xx, yy, 1*sizeMod, 1*sizeMod, 0, c_white, 1);
+    //    InvAnims[i].Size = lerp(InvAnims[i].Size, 1.1, .2);
         
-        /*if Inventory[i] != -1 {                                //If statement is used for later in creating the description box
-            ItemDescription = Inventory[i][0].Description;
+    //    /*if Inventory[i] != -1 {                                //If statement is used for later in creating the description box
+    //        ItemDescription = Inventory[i][0].Description;
         
-        } */              
-    } else {
-        draw_sprite_ext(InvSlot, 1, xx, yy, 1*sizeMod, 1*sizeMod, 0, c_white, 1);
-        InvAnims[i].Size = lerp(InvAnims[i].Size, 1, .1);
-    }
+    //    } */              
+    //} else {
+    //    draw_sprite_ext(InvSlot, 1, xx, yy, 1*sizeMod, 1*sizeMod, 0, c_white, 1);
+    //    InvAnims[i].Size = lerp(InvAnims[i].Size, 1, .1);
+    //}
     
     
     
@@ -44,5 +66,12 @@ for(var i = 0; i< array_length(Inventory); i++)
         draw_sprite(Inventory[i][0].Sprite, 0, xx, yy);
     
     }
+	if (i == selectedSlot)
+	{
+		draw_set_color(c_yellow);
+		draw_rectangle(left - 5, top - 5, right + 5, bottom + 5, true);
+		
+		draw_set_color(c_white);
+	}
 }
 }
