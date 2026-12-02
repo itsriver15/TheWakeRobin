@@ -12,8 +12,8 @@
     "path":"folders/Objects.yy",
   },
   "parentObjectId":{
-    "name":"obj_interactableobj_parent",
-    "path":"objects/obj_interactableobj_parent/obj_interactableobj_parent.yy",
+    "name":"obj_Interactable",
+    "path":"objects/obj_Interactable/obj_Interactable.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
