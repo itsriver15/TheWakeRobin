@@ -9,7 +9,10 @@
     "name":"bouncer_puzzle",
     "path":"folders/Objects/Puzzles/bouncer_puzzle.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_ring_parent",
+    "path":"objects/obj_ring_parent/obj_ring_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
