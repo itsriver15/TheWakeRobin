@@ -1,5 +1,7 @@
 event_inherited();
 
+puzzle_id = "code"; 
+
 digit_one = "";
 digit_two = "";
 digit_three = "";
@@ -41,7 +43,7 @@ function checkCode() {
 		
 	} else {
 		Incorrect();
-		trackedDigit = 1;
+		resetCode();
 	}
 }
 
