@@ -1,10 +1,10 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_ringStand",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":55,
-  "bbox_left":5,
-  "bbox_right":59,
+  "bbox_left":25,
+  "bbox_right":42,
   "bbox_top":2,
   "collisionKind":1,
   "collisionTolerance":0,
