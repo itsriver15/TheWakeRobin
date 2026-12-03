@@ -16,6 +16,7 @@
     {"$GMFolder":"","%Name":"Menus","folderPath":"folders/Objects/Menus.yy","name":"Menus","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"npcs","folderPath":"folders/Objects/npcs.yy","name":"npcs","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Puzzles","folderPath":"folders/Objects/Puzzles.yy","name":"Puzzles","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"bouncer_puzzle","folderPath":"folders/Objects/Puzzles/bouncer_puzzle.yy","name":"bouncer_puzzle","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"keypad","folderPath":"folders/Objects/Puzzles/keypad.yy","name":"keypad","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"testing","folderPath":"folders/Objects/Puzzles/testing.yy","name":"testing","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
