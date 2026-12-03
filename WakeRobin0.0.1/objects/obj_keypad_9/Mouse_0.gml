@@ -1,1 +1,0 @@
-setAnswerDigit("9")

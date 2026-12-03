@@ -1,11 +1,21 @@
 done = false;
 puzzle_id = "test";
-layer_name = "puzzle_layer_" + puzzle_id;
 
-function mark_as_complete( complete_Condition) {
-	show_debug_message("Puzzle complete");
-    if (complete_Condition && !done) {
-        done = true;
-        layer_destroy(layer_name)
+
+function mark_as_complete(_complete_condition) {
+    if (!_complete_condition || done) {
+        return;
     }
+
+    var _layer_name = "puzzle_layer_" + string(puzzle_id);
+    var _layer_id = layer_get_id(_layer_name);
+
+    if (_layer_id == -1) {
+        show_debug_message("Puzzle layer not found: " + _layer_name);
+        return;
+    }
+
+    show_debug_message("Destroying puzzle layer: " + _layer_name);
+    done = true;
+    layer_destroy(_layer_id);
 }
