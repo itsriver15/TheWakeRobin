@@ -1,7 +1,7 @@
 // Initialize player parameters
 
 PlayerHP = 3;
-PlayerSpeed = 10;
+PlayerSpeed = 5;
 
 
 // Sprite setup
