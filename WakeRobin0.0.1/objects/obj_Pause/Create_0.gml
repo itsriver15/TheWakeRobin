@@ -3,7 +3,8 @@ pause = false;
 pauseSurf = -1;
 pauseSurfBuffer = -1;
 
-pauseButton = ord("P")
+pauseButton = ord("P");
+leaveButton = vk_escape;
 
 resW = display_get_width();
 resH = display_get_height();
