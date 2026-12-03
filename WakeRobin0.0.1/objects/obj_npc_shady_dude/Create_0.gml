@@ -1,6 +1,7 @@
 interactionRange = 64;
 
 npcName = "Shady Guy";
+npcTalkSprite = spr_npc_test;
 
 dialogue = [
     "Psst!",
