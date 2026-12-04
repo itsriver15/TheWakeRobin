@@ -9,7 +9,10 @@
     "name":"bouncer_puzzle",
     "path":"folders/Objects/Puzzles/bouncer_puzzle.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_ring_parent",
+    "path":"objects/obj_ring_parent/obj_ring_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -27,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_ring4",
+    "path":"sprites/spr_ring4/spr_ring4.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
