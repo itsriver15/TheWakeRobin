@@ -14,6 +14,23 @@ function scr_ObjectInteraction(ItemCheck){
 		}
 		
 	}else{
+		//Checks if the item is a food puzzle item
+		if (ItemCheck.isFood){
+			if(!ItemCheck.AlreadyInteracted){
+			//Accesses the manager object in the room
+			var manager = instance_find(obj_puzzle1_manager, 0);
+			//If manager exists
+			if (instance_exists(obj_puzzle1_manager)){
+				//adds the food objects name into the player_sequence array in the manager
+				array_push(manager.player_sequence, ItemCheck.PuzzleFoodName);
+				show_message("Food interacted with" + ItemCheck.PuzzleFoodName);
+				show_debug_message("Successfully interacted with: " + ItemCheck.PuzzleFoodName);
+				//Confirms that the object has been interacted with and therefore cannot be accessed again 
+				ItemCheck.AlreadyInteracted = true;
+			}
+		}
+			
+	}
 		show_debug_message("Interacted with a thing!(no pickup)")}
 	
 	
