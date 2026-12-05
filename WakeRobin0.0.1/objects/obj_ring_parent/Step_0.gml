@@ -1,8 +1,7 @@
 var _mx = mouse_x;
 var _my = mouse_y;
 
-pickup_offset_x = 0;
-pickup_offset_y = 0;
+
 
 if (slot_index == -1 && mouse_check_button_pressed(mb_left)) {
     var _bounds = get_drawn_ring_bounds();
