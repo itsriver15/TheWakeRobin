@@ -5,11 +5,11 @@ layer_name = "puzzle_layer_bouncer";
 
 // Slot positions relative to the controller, bottom to top.
 slots = [
-    { x_offset: 0, y_offset:    0, expected_ring: obj_ring_5 },
-    { x_offset: 0, y_offset:  -33, expected_ring: obj_ring_4 }, 
-    { x_offset: 0, y_offset:  -65, expected_ring: obj_ring_3 }, 
-    { x_offset: 0, y_offset:  -92, expected_ring: obj_ring_2 }, 
-    { x_offset: 0, y_offset: -120, expected_ring: obj_ring_1 }  
+    { x_offset: 0, y_offset:    0, expected_ring: obj_ring_5 }, // Bottom
+    { x_offset: 0, y_offset:  -39, expected_ring: obj_ring_4 },
+    { x_offset: 0, y_offset:  -77, expected_ring: obj_ring_3 },
+    { x_offset: 0, y_offset: -109, expected_ring: obj_ring_2 },
+    { x_offset: 0, y_offset: -142, expected_ring: obj_ring_1 }  // Top
 ];
 
 drop_tolerance_x = 45;
@@ -23,49 +23,46 @@ function drop_ring(_ring) {
         return;
     }
 
+    var _bounds = _ring.get_drawn_ring_bounds();
+    var _center_x = (_bounds.left + _bounds.right) * 0.5;
+    var _center_y = (_bounds.top + _bounds.bottom) * 0.5;
+
+    var _top_slot = slots[array_length(slots) - 1];
+    var _bottom_slot = slots[0];
+    var _over_peg = point_in_rectangle(
+        _center_x, _center_y,
+        x - drop_tolerance_x,
+        y + _top_slot.y_offset - drop_tolerance_y,
+        x + drop_tolerance_x,
+        y + _bottom_slot.y_offset + drop_tolerance_y
+    );
+
     var _new_slot = -1;
-    var _closest_distance = infinity;
 
-    for (var _i = 0; _i < array_length(slots); _i++) {
-        var _slot = slots[_i];
-        var _dx = _ring.x - (x + _slot.x_offset);
-        var _dy = _ring.y - (y + _slot.y_offset);
-
-        if (abs(_dx) > drop_tolerance_x || abs(_dy) > drop_tolerance_y) {
-            continue;
-        }
-
-        var _distance = _dx * _dx + _dy * _dy;
-
-        if (_distance < _closest_distance) {
-            _closest_distance = _distance;
-            _new_slot = _i;
+    if (_over_peg) {
+        for (var _i = 0; _i < array_length(placed_rings); _i++) {
+            if (placed_rings[_i] == noone) {
+                _new_slot = _i;
+                break;
+            }
         }
     }
 
-    // A miss sends the ring back to where it was picked up.
     if (_new_slot == -1) {
-        _ring.x = _ring.home_x;
-        _ring.y = _ring.home_y;
-        return;
-    }
-
-    // An occupied slot also sends the ring back.
-    if (placed_rings[_new_slot] != noone) {
-        _ring.x = _ring.home_x;
-        _ring.y = _ring.home_y;
+        _ring.draw_offset_x = 0;
+        _ring.draw_offset_y = 0;
         return;
     }
 
     var _target = slots[_new_slot];
-    _ring.x = x + _target.x_offset;
-    _ring.y = y + _target.y_offset;
+    _ring.draw_offset_x += x + _target.x_offset - _center_x;
+    _ring.draw_offset_y += y + _target.y_offset - _center_y;
     _ring.slot_index = _new_slot;
     placed_rings[_new_slot] = _ring;
 
     var _correct_order = true;
 
-    for (var _i = 0; _i < array_length(placed_rings); _i++) {
+    for (var _i = 0; _i < array_length(slots); _i++) {
         var _placed_ring = placed_rings[_i];
 
         if (_placed_ring == noone) {
