@@ -24,9 +24,11 @@ function drop_ring(_ring) {
     }
 
     var _bounds = _ring.get_drawn_ring_bounds();
-    var _center_x = (_bounds.left + _bounds.right) * 0.5;
-    var _center_y = (_bounds.top + _bounds.bottom) * 0.5;
-
+var _center_x = (_bounds.left + _bounds.right) * 0.5
+    + _ring.pickup_offset_x;
+var _center_y = (_bounds.top + _bounds.bottom) * 0.5
+    + _ring.pickup_offset_y;
+	
     var _top_slot = slots[array_length(slots) - 1];
     var _bottom_slot = slots[0];
     var _over_peg = point_in_rectangle(
@@ -79,6 +81,13 @@ function drop_ring(_ring) {
         Correct();
     } else {
         Incorrect();
+		for (var _i = 0; _i < array_length(placed_rings); _i++) {
+    var _placed_ring = placed_rings[_i];
+    _placed_ring.draw_offset_x = 0;
+    _placed_ring.draw_offset_y = 0;
+    _placed_ring.slot_index = -1;
+    placed_rings[_i] = noone;
+}
     }
 }
 
