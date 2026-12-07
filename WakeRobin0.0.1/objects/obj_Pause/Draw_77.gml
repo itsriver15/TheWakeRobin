@@ -2,6 +2,12 @@ gpu_set_blendenable(false);
 
 if (pause)
 {
+	if(keyboard_check_pressed(leaveButton))
+	{
+		pause = false;
+		room_goto(0);
+	}else{
+	
 	surface_set_target(application_surface);
 		if (surface_exists(pauseSurf)) draw_surface(pauseSurf, 0, 0);
 		else
@@ -10,6 +16,7 @@ if (pause)
 			buffer_set_surface(pauseSurfBuffer, pauseSurf, 0);
 		}
 	surface_reset_target();
+	}
 }
 
 if (keyboard_check_pressed(pauseButton))

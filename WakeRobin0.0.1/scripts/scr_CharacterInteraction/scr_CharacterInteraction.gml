@@ -1,6 +1,15 @@
 function scr_CharacterInteraction(CharCheck)
 {
     if (!instance_exists(CharCheck)) return;
+	// Start the ring quest when talking to Clouncer
+	if (CharCheck.object_index == obj_npc_clouncer)
+	{
+		if (!global.ringsVisible)
+		{
+			global.ringsVisible = true;
+			show_debug_message("Clouncer's rings are now visible!");
+    }
+}
 
     var inventory = instance_find(InventoryObject, 0);
 	//Checks if character has a fetch quest, if not then return regular dialogue
