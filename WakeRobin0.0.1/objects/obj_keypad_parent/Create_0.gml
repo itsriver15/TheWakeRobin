@@ -14,6 +14,7 @@ real_digit_three = "4";
 real_digit_four = "1";
 
 function setAnswerDigit(_number) {
+	show_debug_message("Keypad received: " + _number);
 	switch (trackedDigit) {
 		case 1: digit_one = _number; trackedDigit++; break;
 		case 2: digit_two = _number; trackedDigit++; break;
@@ -23,6 +24,7 @@ function setAnswerDigit(_number) {
 		resetCode();
 		break;
 	}
+	show_debug_message("Tracked digit: " + string(trackedDigit));
 show_debug_message(
     "Instance " + string(id) +
     " | Digits: " + digit_one + digit_two + digit_three + digit_four +
@@ -38,23 +40,37 @@ if (trackedDigit == 5) {
 
 
 function checkCode() {
-	if (digit_one == real_digit_one && digit_two == real_digit_two && digit_three == real_digit_three && digit_four == real_digit_four) {
-		Correct();
-		
-	} else {
-		Incorrect();
-		resetCode();
-	}
+	show_debug_message("CHECKING CODE");
+	if (digit_one == real_digit_one &&
+    digit_two == real_digit_two &&
+    digit_three == real_digit_three &&
+    digit_four == real_digit_four) {
+
+    Correct();
+	//show_debug_message("Controller frame: " + string(_frame));
+//show_debug_message("Frame exists: " + string(instance_exists(_frame)));
+    resetCode();
+
+} else {
+    Incorrect();
+	//show_debug_message("Controller frame: " + string(_frame));
+//show_debug_message("Frame exists: " + string(instance_exists(_frame)));
+    resetCode();
+}
 }
 
 
 
-function resetCode () {
-		trackedDigit = 1;
-		digit_one = "";
-		digit_two = "";
-		digit_three = "";
-		digit_four = "";
+function resetCode() {
+    trackedDigit = 1;
+    digit_one = "";
+    digit_two = "";
+    digit_three = "";
+    digit_four = "";
+
+    with (obj_keypad_parent) {
+        image_blend = c_white;
+    }
 }
 
 //still need to make: a delete button, an enter button, and a screen that shows the code
