@@ -1,4 +1,6 @@
-CanPickup = true;
+CanPickup = false;
+isRing = true;
+Count = 1;
 InteractableData = new Item (
 2, 
 "Ring 5",
@@ -7,3 +9,4 @@ false,
 spr_ring5
 
 )
+visible = false;

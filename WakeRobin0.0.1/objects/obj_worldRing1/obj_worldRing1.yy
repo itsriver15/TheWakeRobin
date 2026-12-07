@@ -3,6 +3,7 @@
   "%Name":"obj_worldRing1",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_worldRing1",
@@ -30,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_ring2",
-    "path":"sprites/spr_ring2/spr_ring2.yy",
+    "name":"spr_ring1",
+    "path":"sprites/spr_ring1/spr_ring1.yy",
   },
   "spriteMaskId":null,
   "visible":true,
