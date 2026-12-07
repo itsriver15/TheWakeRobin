@@ -12,7 +12,10 @@
     "name":"Objects",
     "path":"folders/Objects.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_Interactable",
+    "path":"objects/obj_Interactable/obj_Interactable.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -35,5 +38,5 @@
     "path":"sprites/spr_ring4/spr_ring4.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }
