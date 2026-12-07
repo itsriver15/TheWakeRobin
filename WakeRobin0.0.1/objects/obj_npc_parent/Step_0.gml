@@ -15,7 +15,7 @@ if (player != noone) {
     if (distance <= interactionRange) {
         playerNearby = true;
 
-        if (keyboard_check_pressed(vk_space)) {
+        if (keyboard_check_pressed(ord("E"))) {
 
             // Start dialogue
             if (!dialogueActive) {
