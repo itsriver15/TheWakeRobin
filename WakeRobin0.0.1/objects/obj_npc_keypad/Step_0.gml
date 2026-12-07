@@ -16,7 +16,7 @@ if (player != noone) {
         playerNearby = true;
 
         if (keyboard_check_pressed(ord("E"))) {
-			
+			layer_set_visible("puzzle_layer_code", true);
         }
     }
 }
