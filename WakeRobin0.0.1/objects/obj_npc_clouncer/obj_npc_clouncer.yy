@@ -15,8 +15,8 @@
     "path":"folders/Objects/npcs.yy",
   },
   "parentObjectId":{
-    "name":"obj_collidable",
-    "path":"objects/obj_collidable/obj_collidable.yy",
+    "name":"obj_npc_parent",
+    "path":"objects/obj_npc_parent/obj_npc_parent.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
