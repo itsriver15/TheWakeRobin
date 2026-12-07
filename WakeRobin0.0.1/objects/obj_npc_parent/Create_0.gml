@@ -1,7 +1,7 @@
 interactionRange = 64;
 
 npcName = "Parent";
-npcTalkSprite = spr_npc_test;
+
 
 dialogue = [
     "Hello, traveler!",
