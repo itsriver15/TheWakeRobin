@@ -17,6 +17,14 @@ if (player != noone) {
 
         if (keyboard_check_pressed(ord("E"))) {
 			layer_set_visible("puzzle_layer_code", true);
+			var _controller = instance_find(obj_keypad_controller, 0);
+
+if (_controller != noone) {
+    show_debug_message("Controller found");
+    show_debug_message("Frame exists: " + string(instance_exists(_controller._frame)));
+} else {
+    show_debug_message("Controller missing");
+}
         }
     }
 }
