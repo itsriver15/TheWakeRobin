@@ -27,9 +27,8 @@ if (dialogueActive) {
     draw_text_transformed(boxX + 20, boxY + 75, dialogue[dialogueIndex], 0.7, 0.7, 0);
 
     // Draw advance prompt
-    draw_text(boxX + boxWidth - 400, boxY + boxHeight - 35, "SPACE - Continue");
+    draw_text(boxX + boxWidth - 400, boxY + boxHeight - 35, "E - Continue");
 
-	draw_sprite_stretched(npcTalkSprite, 0, boxX + 20, boxY - sprite_get_height(npcTalkSprite), 90, 90);
     // Reset drawing settings
     draw_set_color(c_white);
     draw_set_alpha(1);

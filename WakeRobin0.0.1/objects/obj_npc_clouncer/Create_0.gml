@@ -1,7 +1,7 @@
 interactionRange = 64;
 
 npcName = "Clouncer";
-npcTalkSprite = spr_npc_test;
+
 
 dialogue = [
     "Honk!"
