@@ -19,7 +19,7 @@
   "height":200,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"37f74eb0-5df0-427a-b446-8bb6e9bf1438","blendMode":0,"displayName":"default","isLocked":false,"name":"37f74eb0-5df0-427a-b446-8bb6e9bf1438","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"503177e9-cfcf-40d7-9bf3-741068408333","blendMode":0,"displayName":"default","isLocked":false,"name":"503177e9-cfcf-40d7-9bf3-741068408333","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_carniebooth_3",
   "nineSlice":null,
