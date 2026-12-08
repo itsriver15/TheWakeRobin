@@ -1,4 +1,4 @@
-interactionRange = 64;
+interactionRange = 150;
 
 npcName = "The Corny King";
 

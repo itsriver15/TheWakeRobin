@@ -1,4 +1,4 @@
-interactionRange = 64;
+interactionRange = 200;
 
 npcName = "";
 
