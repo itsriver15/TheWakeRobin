@@ -1,6 +1,7 @@
 // Movement
 
-
+if (!global.dialogueActive)
+{
 if (keyboard_check(leftKey))
 {
 	sprite_index = PlayerSpriteLeft;
@@ -28,6 +29,8 @@ if (keyboard_check(downKey))
     down = true;
 }else{
 	down = false;
+	
+}
 }
 
 
@@ -57,3 +60,14 @@ if (down){
 		currentFacing = playerDirection.Down;
 	}
 }
+if (left || right || up || down){
+	PlayerWalking = true;
+} else {
+	PlayerWalking = false;
+}
+
+if (PlayerWalking) image_speed = 1;
+		else {
+			image_speed = 1;
+			image_index = 1;
+		}

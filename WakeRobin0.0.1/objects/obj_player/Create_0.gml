@@ -2,8 +2,7 @@
 
 PlayerHP = 3;
 PlayerSpeed = 5;
-
-
+PlayerWalking = false;
 // Sprite setup
 
 PlayerSpriteLeft = spr_player_left;

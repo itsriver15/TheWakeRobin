@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_ring4",
+    "path":"sprites/spr_ring4/spr_ring4.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
