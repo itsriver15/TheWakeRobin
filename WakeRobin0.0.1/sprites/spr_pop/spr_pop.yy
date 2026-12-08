@@ -1,8 +1,8 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_pop",
-  "bboxMode":0,
-  "bbox_bottom":63,
+  "bboxMode":2,
+  "bbox_bottom":53,
   "bbox_left":2,
   "bbox_right":61,
   "bbox_top":0,

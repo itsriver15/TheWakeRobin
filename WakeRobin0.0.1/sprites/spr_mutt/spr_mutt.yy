@@ -1,8 +1,8 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_mutt",
-  "bboxMode":0,
-  "bbox_bottom":60,
+  "bboxMode":2,
+  "bbox_bottom":52,
   "bbox_left":0,
   "bbox_right":75,
   "bbox_top":0,
