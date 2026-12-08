@@ -10,3 +10,4 @@ spr_ring5
 
 )
 visible = false;
+mask_index = -1

@@ -134,6 +134,7 @@
     {"id":{"name":"spr_circus_tent","path":"sprites/spr_circus_tent/spr_circus_tent.yy",},},
     {"id":{"name":"spr_corndog","path":"sprites/spr_corndog/spr_corndog.yy",},},
     {"id":{"name":"spr_correct","path":"sprites/spr_correct/spr_correct.yy",},},
+    {"id":{"name":"spr_empty","path":"sprites/spr_empty/spr_empty.yy",},},
     {"id":{"name":"spr_end_credits_background","path":"sprites/spr_end_credits_background/spr_end_credits_background.yy",},},
     {"id":{"name":"spr_end_credits_warp_block","path":"sprites/spr_end_credits_warp_block/spr_end_credits_warp_block.yy",},},
     {"id":{"name":"spr_enviornment","path":"sprites/spr_enviornment/spr_enviornment.yy",},},

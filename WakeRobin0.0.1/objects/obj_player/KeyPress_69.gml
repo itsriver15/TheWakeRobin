@@ -5,19 +5,19 @@ var dy = 0;
 
 if (currentFacing == playerDirection.Right)
 {
-    dx = 40;
+    dx = 60;
 }
 else if (currentFacing == playerDirection.Left)
 {
-    dx = -40;
+    dx = -60;
 }
 else if (currentFacing == playerDirection.Up)
 {
-    dy = -40;
+    dy = -80;
 }
 else if (currentFacing == playerDirection.Down)
 {
-    dy = 40;
+    dy = 80;
 }
 // Invisible line sticks out from the player, detecting if obj_Interactable is in front of the player
 var ItemCheck = collision_line(
