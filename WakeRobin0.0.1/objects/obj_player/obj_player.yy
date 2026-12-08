@@ -35,6 +35,9 @@
     "name":"spr_player_neutral",
     "path":"sprites/spr_player_neutral/spr_player_neutral.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_player_neutral",
+    "path":"sprites/spr_player_neutral/spr_player_neutral.yy",
+  },
   "visible":true,
 }
