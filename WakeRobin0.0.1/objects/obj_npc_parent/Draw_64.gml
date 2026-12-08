@@ -24,7 +24,7 @@ if (dialogueActive) {
 
     // Draw current dialogue line
 	
-    draw_text_transformed(boxX + 20, boxY + 75, dialogue[dialogueIndex], 0.7, 0.7, 0);
+    draw_text_transformed(boxX + 20, boxY + 75, dialogue[dialogueNumber][dialogueIndex], 0.7, 0.7, 0);
 
     // Draw advance prompt
     draw_text(boxX + boxWidth - 400, boxY + boxHeight - 35, "E - Continue");

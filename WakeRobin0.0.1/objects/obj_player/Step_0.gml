@@ -1,6 +1,7 @@
 // Movement
 
-
+if (!global.dialogueActive)
+{
 if (keyboard_check(leftKey))
 {
 	sprite_index = PlayerSpriteLeft;
@@ -29,6 +30,7 @@ if (keyboard_check(downKey))
 }else{
 	down = false;
 	
+}
 }
 
 

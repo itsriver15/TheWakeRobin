@@ -7,10 +7,13 @@ playerNearby = false;
 if (player != noone) {
 
     // Calculate distance between NPC and player
-    var distance = point_distance(
-        x, y,
-        player.x, player.y
-    );
+    var npcCenterX = x + (bbox_right - bbox_left) / 2;
+	var npcCenterY = y + (bbox_bottom - bbox_top) / 2;
+
+	var playerCenterX = player.x + (player.bbox_right - player.bbox_left) / 2;
+	var playerCenterY = player.y + (player.bbox_bottom - player.bbox_top) / 2;
+
+	var distance = point_distance(npcCenterX, npcCenterY, playerCenterX, playerCenterY);
 
     if (distance <= interactionRange) {
         playerNearby = true;
