@@ -9,11 +9,6 @@ drag_offset_y = 0;
 pickup_offset_x = 0;
 pickup_offset_y = 0;
 
-if (object_index == obj_ring_1) {
-    pickup_offset_x = -46;
-    pickup_offset_y = -68;
-}
-
 function get_drawn_ring_bounds() {
     var _sprite = sprite_index;
     var _draw_x = x + draw_offset_x;
