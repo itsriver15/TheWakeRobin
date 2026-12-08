@@ -9,4 +9,6 @@ false,
 spr_ring4
 
 )
+mask_index = spr_empty;
+
 visible = false;
