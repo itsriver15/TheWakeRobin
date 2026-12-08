@@ -79,6 +79,7 @@ var _center_y = (_bounds.top + _bounds.bottom) * 0.5
     if (_correct_order) {
         solved = true;
         Correct();
+		global.puzzle2complete = true;
     } else {
         Incorrect();
 		for (var _i = 0; _i < array_length(placed_rings); _i++) {

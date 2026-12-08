@@ -95,6 +95,7 @@
     {"id":{"name":"obj_puzzle_element_parent","path":"objects/obj_puzzle_element_parent/obj_puzzle_element_parent.yy",},},
     {"id":{"name":"obj_puzzle_exit_btn_parent","path":"objects/obj_puzzle_exit_btn_parent/obj_puzzle_exit_btn_parent.yy",},},
     {"id":{"name":"obj_puzzle_frame","path":"objects/obj_puzzle_frame/obj_puzzle_frame.yy",},},
+    {"id":{"name":"obj_puzzlecontroller","path":"objects/obj_puzzlecontroller/obj_puzzlecontroller.yy",},},
     {"id":{"name":"obj_quest_checker","path":"objects/obj_quest_checker/obj_quest_checker.yy",},},
     {"id":{"name":"obj_ring_1","path":"objects/obj_ring_1/obj_ring_1.yy",},},
     {"id":{"name":"obj_ring_2","path":"objects/obj_ring_2/obj_ring_2.yy",},},

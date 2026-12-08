@@ -47,6 +47,7 @@ function checkCode() {
     digit_four == real_digit_four) {
 
     Correct();
+	global.puzzle1complete = true;
 	//show_debug_message("Controller frame: " + string(_frame));
 //show_debug_message("Frame exists: " + string(instance_exists(_frame)));
     resetCode();
