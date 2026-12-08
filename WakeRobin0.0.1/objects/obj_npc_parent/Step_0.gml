@@ -1,19 +1,18 @@
-
 var player = instance_find(obj_player, 0);
 
 playerNearby = false;
 
-// Check whether the player exists
 if (player != noone) {
 
-    // Calculate distance between NPC and player
+    // Calculate NPC center
     var npcCenterX = x + (bbox_right - bbox_left) / 2;
-	var npcCenterY = y + (bbox_bottom - bbox_top) / 2;
+    var npcCenterY = y + (bbox_bottom - bbox_top) / 2;
 
-	var playerCenterX = player.x + (player.bbox_right - player.bbox_left) / 2;
-	var playerCenterY = player.y + (player.bbox_bottom - player.bbox_top) / 2;
+    // Calculate player center
+    var playerCenterX = player.x + (player.bbox_right - player.bbox_left) / 2;
+    var playerCenterY = player.y + (player.bbox_bottom - player.bbox_top) / 2;
 
-	var distance = point_distance(npcCenterX, npcCenterY, playerCenterX, playerCenterY);
+    var distance = point_distance(npcCenterX, npcCenterY, playerCenterX, playerCenterY);
 
     if (distance <= interactionRange) {
         playerNearby = true;
@@ -33,14 +32,19 @@ if (player != noone) {
             }
             else {
 
-                // Advance to the next dialogue line
+                // Advance dialogue line
                 dialogueIndex++;
 
-                // End dialogue when all lines have been displayed
-                if (dialogueIndex >= array_length(dialogue)) {
+                // Check current conversation length
+                if (dialogueIndex >= array_length(dialogue[dialogueNumber])) {
 
                     dialogueActive = false;
                     global.dialogueActive = false;
+
+                    // Advance conversation, stopping at the last one
+                    if (dialogueNumber < array_length(dialogue) - 1) {
+                        dialogueNumber++;
+                    }
                 }
             }
         }

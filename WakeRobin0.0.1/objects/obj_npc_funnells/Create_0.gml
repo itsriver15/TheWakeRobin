@@ -1,6 +1,6 @@
 interactionRange = 64;
 
-npcName = "";
+npcName = "Fun Nell";
 
 
 dialogue = [
