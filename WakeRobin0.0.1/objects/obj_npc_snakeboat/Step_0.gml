@@ -21,9 +21,31 @@ if (player != noone) {
 
         if (keyboard_check_pressed(ord("E"))) {
 
+            // Start dialogue
             if (!dialogueActive) {
 
                 if (!global.dialogueActive) {
+
+                    // First time talking to Charon
+                    if (!hasTalked) {
+
+                        currentDialogue = dialogue;
+                        dialogueNumber = 0;
+                    }
+                    // Check whether all three puzzles are complete
+                    else if (global.puzzle1complete &&
+                             global.puzzle2complete &&
+                             global.puzzle3complete) {
+
+                        currentDialogue = completeDialogue;
+                        dialogueNumber = 0;
+                    }
+                    // Player has talked to Charon, but hasn't completed the puzzles
+                    else {
+
+                        currentDialogue = incorrectDialogue;
+                        dialogueNumber = 0;
+                    }
 
                     dialogueActive = true;
                     dialogueIndex = 0;
@@ -33,28 +55,46 @@ if (player != noone) {
             }
             else {
 
+                // Advance dialogue
                 dialogueIndex++;
 
                 // Check current conversation length
-                if (dialogueIndex >= array_length(dialogue[dialogueNumber])) {
+                if (dialogueIndex >= array_length(currentDialogue[dialogueNumber])) {
 
                     dialogueActive = false;
                     global.dialogueActive = false;
 
-				
-                    // Advance conversation, stopping at the last one
-                    if (dialogueNumber < array_length(dialogue) - 1) {
-                        dialogueNumber++;
+                    // Mark Charon as talked to after the introductory dialogue
+                    if (currentDialogue == dialogue) {
+                        hasTalked = true;
+                    }
+
+                    // If the completed dialogue was the ending dialogue, change rooms
+                    if (currentDialogue == completeDialogue) {
+                        room_goto(rm_end_credits_room);
                     }
                 }
-				if (dialogueActive && dialogueNumber = 0 && dialogueIndex >= 5) {
-					 npcName = "Charon";
-				} else if (dialogueActive && dialogueNumber = 2 && dialogueIndex == 2){
-					npcName = "";
-				} else if (dialogueActive && dialogueNumber = 2 && dialogueIndex > 2){
-					npcName = "Charon";
-			
-				}
+
+                // Update Charon's name
+                if (dialogueActive &&
+                    currentDialogue == dialogue &&
+                    dialogueNumber == 0 &&
+                    dialogueIndex >= 5) {
+
+                    npcName = "Charon";
+                }
+                else if (dialogueActive &&
+                    currentDialogue == completeDialogue &&
+                    dialogueIndex == 2) {
+
+                    npcName = "";
+                }
+                else if (dialogueActive &&
+                    currentDialogue == completeDialogue &&
+                    dialogueIndex > 2) {
+
+                    npcName = "Charon";
+                }
             }
         }
     }

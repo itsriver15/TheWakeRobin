@@ -41,6 +41,12 @@ dialogue = [
 	]
 ];
 
+
+pretalkdialogue = [
+[
+"You don't have any reason to be here."
+]
+];
 dialogueIndex = 0;
 dialogueNumber = 0;
 dialogueActive = false;

@@ -1,4 +1,4 @@
-interactionRange = 64;
+interactionRange = 104;
 
 npcName = "Clouncer";
 

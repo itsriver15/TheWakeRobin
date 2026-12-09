@@ -10,6 +10,11 @@ dialogue = [
 	"Not bothering to speak, he dumps a scoop directly onto the porcelain."
 	]
 ];
+pretalkdialogue = [
+[
+"You don't have any reason to be here."
+]
+];
 
 dialogueIndex = 0;
 dialogueNumber = 0;

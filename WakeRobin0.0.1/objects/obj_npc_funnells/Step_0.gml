@@ -19,6 +19,15 @@ if (player != noone) {
 
         if (keyboard_check_pressed(ord("E"))) {
 
+            // Select dialogue array
+            var currentDialogue;
+
+            if (global.hasTalked == true) {
+                currentDialogue = dialogue;
+            } else {
+                currentDialogue = pretalkdialogue;
+            }
+
             // Start dialogue
             if (!dialogueActive) {
 
@@ -26,6 +35,7 @@ if (player != noone) {
 
                     dialogueActive = true;
                     dialogueIndex = 0;
+                    dialogueNumber = 0;
 
                     global.dialogueActive = true;
                 }
@@ -36,30 +46,37 @@ if (player != noone) {
                 dialogueIndex++;
 
                 // Check current conversation length
-                if (dialogueIndex >= array_length(dialogue[dialogueNumber])) {
+                if (dialogueIndex >= array_length(currentDialogue[dialogueNumber])) {
 
                     dialogueActive = false;
                     global.dialogueActive = false;
 
                     // Advance conversation, stopping at the last one
-                    if (dialogueNumber < array_length(dialogue) - 1) {
+                    if (dialogueNumber < array_length(currentDialogue) - 1) {
                         dialogueNumber++;
                     }
                 }
-				if (dialogueNumber == 0 && (dialogueIndex == 2)) {
-				  npcName = "";
-				} else {
-					npcName = "Fun Nell";
-				}
+
+                // Update NPC name (normal dialogue only)
+                if (global.hasTalked == true) {
+
+                    if (dialogueNumber == 0 && dialogueIndex == 2) {
+                        npcName = "";
+                    } else {
+                        npcName = "Fun Nell";
+                    }
+                }
             }
-			
-			//test to see if stand can activate cake object
-			var cake = instance_find(obj_food_cake, 0);
-			
-			if (cake != noone) {
-				scr_ObjectInteraction(cake);
-			
-			}
+
+            // Only allow cake interaction after talking to the other NPC
+            if (global.hasTalked == true) {
+
+                var cake = instance_find(obj_food_cake, 0);
+
+                if (cake != noone) {
+                    scr_ObjectInteraction(cake);
+                }
+            }
         }
     }
 }

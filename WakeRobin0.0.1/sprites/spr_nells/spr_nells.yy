@@ -23,7 +23,7 @@
   ],
   "name":"spr_nells",
   "nineSlice":null,
-  "origin":0,
+  "origin":6,
   "parent":{
     "name":"npcs",
     "path":"folders/Sprites/npcs.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":0,
-    "yorigin":0,
+    "yorigin":59,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

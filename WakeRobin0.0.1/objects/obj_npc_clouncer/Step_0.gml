@@ -29,15 +29,25 @@ if (player != noone) {
 
                 if (!global.dialogueActive) {
 
-                    dialogueActive = true;
                     dialogueIndex = 0;
 
+                    // Select dialogue based on progression
+                    if (global.puzzle2complete) {
+                        currentDialogue = completionDialogue;
+                    }
+                    else if (global.ringsCollected == 5) {
+                        currentDialogue = collectedRingDialogue;
+                    }
+                    else if (dialogueNumber >= 1) {
+                        currentDialogue = badDialogue;
+                    }
+                    else {
+                        currentDialogue = dialogue;
+                    }
+
+                    dialogueActive = true;
                     global.dialogueActive = true;
                 }
-				if (global.ringsCollected == 5){
-						dialogueNumber = 2
-						dialogueActive = true;
-						} 
             }
             else {
 
@@ -45,25 +55,38 @@ if (player != noone) {
                 dialogueIndex++;
 
                 // Check current conversation length
-                if (dialogueIndex >= array_length(dialogue[dialogueNumber])) {
+                if (dialogueIndex >= array_length(currentDialogue[0])) {
 
                     dialogueActive = false;
                     global.dialogueActive = false;
 
-                    // Clouncer's rings become visible
-                    global.ringsVisible = true;
-                    show_debug_message("Clouncer's rings are now visible!");
+                    // First conversation completed
+                    if (currentDialogue == dialogue) {
 
-                    // Advance conversation, stopping at the last one
-                    if (dialogueNumber < array_length(dialogue) - 1) {
-                        dialogueNumber++;
+                        dialogueNumber = 1;
+
+                        // Clouncer's rings become visible
+                        global.ringsVisible = true;
+                        show_debug_message("Clouncer's rings are now visible!");
                     }
-					// Advance convo, but pulling up ring UI after seeing all 5 are collected.
-					if (global.ringsCollected == 5){
-						layer_set_visible("puzzle_layer_bouncer", true);}
-						else{
-						dialogueNumber = 1}
-					
+
+                    // Repeated dialogue before collecting all rings
+                    else if (currentDialogue == badDialogue) {
+
+                        dialogueNumber = 1;
+                    }
+
+                    // Player has collected all five rings
+                    else if (currentDialogue == collectedRingDialogue) {
+
+                        layer_set_visible("puzzle_layer_bouncer", true);
+                    }
+
+                    // Ring-stacking puzzle completed
+                    else if (currentDialogue == completionDialogue) {
+
+                        // Final dialogue completed
+                    }
                 }
             }
         }

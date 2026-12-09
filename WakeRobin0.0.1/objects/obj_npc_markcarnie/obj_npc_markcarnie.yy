@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_greencarnie",
-    "path":"sprites/spr_greencarnie/spr_greencarnie.yy",
+    "name":"spr_carniplier",
+    "path":"sprites/spr_carniplier/spr_carniplier.yy",
   },
   "spriteMaskId":null,
   "visible":true,

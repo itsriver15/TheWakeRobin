@@ -1,13 +1,14 @@
-interactionRange = 64;
+interactionRange = 100;
 
 npcName = "Parent";
 
 
 dialogue = [
 	[
-    "Hello, traveler!",
-    "This is a test.",
-    "Be careful out there."
+    "Welcome to the Blue Pier!",
+	"...What do you mean you want off?",
+	"Fine, but those ropes are preventing you from leaving, right?",
+	"The only way off the pier is by boat. I suggest you start with that."
 	]
 ];
 

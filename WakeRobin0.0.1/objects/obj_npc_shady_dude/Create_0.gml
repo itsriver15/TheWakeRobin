@@ -1,7 +1,24 @@
 interactionRange = 100;
 
-npcName = "Shady Guy";
-npcTalkSprite = spr_npc_test;
+npcName = "Stock M. Idge";
+
+dialogueIndex = 0;
+dialogueNumber = 0;
+dialogueActive = false;
+playerNearby = false;
+
+eggGiven = false;
+
+global.dialogueActive = false;
+
+egg1 = new Item(
+7,
+"Keypad Egg",
+"Egg for Keypad Puzzle",
+false,
+spr_egg_1);
+
+global.hasTalked = false;
 
 dialogue = [
 	[
@@ -22,12 +39,34 @@ dialogue = [
 	"In a specific way.",
 	"Look, here's a note. It's a secret recipe, so it's like a riddle or somethin'.",
 	"If you can figure it out, then you get your egg AND an awesome recipe as a bonus.",
-	"How's that?"
-	],
+	"How's that?",
+	"The note reads:",
+	"My Special Recipe: First start with something sweet and golden",
+	"Follow it with a slice of something savory",
+	"Add a handful of something that pops",
+	"Then slap something cold onto it to balance the heat",
+	"End it with somethin' that goes on a stick",
+	"Order MATTERS. Don't get Creative.",
+	"- Stock M. Idge"
+	]
+];
+
+incorrectDialogue = [
 	[
 	"I see that you recently read my note about how to prepare my food.",
-	"Please read it again, because you clearly learned nothing from it."
-	],
+	"Please read it again, because you clearly learned nothing from it.",
+	"The note reads:",
+	"My Special Recipe: First start with something sweet and golden",
+	"Follow it with a slice of something savory",
+	"Add a handful of something that pops",
+	"Then slap something cold onto it to balance the heat",
+	"End it with somethin' that goes on a stick",
+	"Order MATTERS. Don't get Creative.",
+	"- Stock M. Idge"
+	]
+]
+
+correctDialogue = [
 	[
 	"Now that's what I'm talkin' about!",
 	"Perfect execution. You're a great pal.",
@@ -36,13 +75,5 @@ dialogue = [
 	"Oh alright.",
 	"You watch as he consumes the paper alongside the food, plate and all."
 	]
-];
+]
 
-
-
-dialogueIndex = 0;
-dialogueNumber = 0;
-dialogueActive = false;
-playerNearby = false;
-
-global.dialogueActive = false;

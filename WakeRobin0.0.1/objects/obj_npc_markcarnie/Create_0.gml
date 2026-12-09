@@ -1,6 +1,6 @@
 interactionRange = 100;
 
-npcName = "Markiplier?";
+npcName = "Carniplier?";
 
 
 dialogue = [

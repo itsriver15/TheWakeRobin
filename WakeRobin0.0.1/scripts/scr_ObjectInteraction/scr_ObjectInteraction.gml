@@ -48,7 +48,6 @@ function scr_ObjectInteraction(ItemCheck)
 				show_debug_message("Found puzzle1 manager!");
 				//adds the food objects name into the player_sequence array in the manager
 				array_push(manager.player_sequence, ItemCheck.PuzzleFoodName);
-				show_message("Food interacted with" + ItemCheck.PuzzleFoodName);
 				show_debug_message("Successfully interacted with: " + ItemCheck.PuzzleFoodName);
 				//Confirms that the object has been interacted with and therefore cannot be accessed again 
 				ItemCheck.AlreadyInteracted = true;

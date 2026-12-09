@@ -19,6 +19,15 @@ if (player != noone) {
 
         if (keyboard_check_pressed(ord("E"))) {
 
+            // Select dialogue array
+            var currentDialogue;
+
+            if (global.hasTalked == true) {
+                currentDialogue = dialogue;
+            } else {
+                currentDialogue = pretalkdialogue;
+            }
+
             // Start dialogue
             if (!dialogueActive) {
 
@@ -26,6 +35,7 @@ if (player != noone) {
 
                     dialogueActive = true;
                     dialogueIndex = 0;
+                    dialogueNumber = 0;
 
                     global.dialogueActive = true;
                 }
@@ -36,15 +46,25 @@ if (player != noone) {
                 dialogueIndex++;
 
                 // Check current conversation length
-                if (dialogueIndex >= array_length(dialogue[dialogueNumber])) {
+                if (dialogueIndex >= array_length(currentDialogue[dialogueNumber])) {
 
                     dialogueActive = false;
                     global.dialogueActive = false;
 
                     // Advance conversation, stopping at the last one
-                    if (dialogueNumber < array_length(dialogue) - 1) {
+                    if (dialogueNumber < array_length(currentDialogue) - 1) {
                         dialogueNumber++;
                     }
+                }
+            }
+
+            // Only allow popcorn interaction after talking to the other NPC
+            if (global.hasTalked == true) {
+
+                var popcorn = instance_find(obj_food_popcorn, 0);
+
+                if (popcorn != noone) {
+                    scr_ObjectInteraction(popcorn);
                 }
             }
         }
