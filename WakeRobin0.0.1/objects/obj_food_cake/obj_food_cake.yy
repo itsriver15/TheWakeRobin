@@ -1,18 +1,20 @@
 {
   "$GMObject":"",
-  "%Name":"obj_puzzle1_manager",
+  "%Name":"obj_food_cake",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_puzzle1_manager",
+  "name":"obj_food_cake",
   "overriddenProperties":[],
   "parent":{
-    "name":"Puzzles",
-    "path":"folders/Objects/Puzzles.yy",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_food",
+    "path":"objects/obj_food/obj_food.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -30,7 +32,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_food_cake",
+    "path":"sprites/spr_food_cake/spr_food_cake.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
