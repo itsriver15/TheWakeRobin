@@ -23,10 +23,9 @@ function scr_ObjectInteraction(ItemCheck)
                 {
                     global.ringQuestComplete = true;
 
-                    show_debug_message("All 5 rings collected!");
+                    show_debug_message("All 5 rings collected! Return to Clouncer.");
 
-                    // Activate ring puzzle
-                    layer_set_visible("puzzle_layer_bouncer", true);
+                   
                 }
             }
 

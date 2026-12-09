@@ -34,6 +34,10 @@ if (player != noone) {
 
                     global.dialogueActive = true;
                 }
+				if (global.ringsCollected == 5){
+						dialogueNumber = 2
+						dialogueActive = true;
+						} 
             }
             else {
 
@@ -54,6 +58,12 @@ if (player != noone) {
                     if (dialogueNumber < array_length(dialogue) - 1) {
                         dialogueNumber++;
                     }
+					// Advance convo, but pulling up ring UI after seeing all 5 are collected.
+					if (global.ringsCollected == 5){
+						layer_set_visible("puzzle_layer_bouncer", true);}
+						else{
+						dialogueNumber = 1}
+					
                 }
             }
         }
