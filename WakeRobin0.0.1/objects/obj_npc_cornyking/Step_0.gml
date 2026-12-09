@@ -52,6 +52,14 @@ if (player != noone) {
 					npcName = "The Corny King";
 				}
             }
+			
+			//test to see if stand can activate cake object
+			var hotdog = instance_find(obj_food_hot_dog, 0);
+			
+			if (hotdog != noone) {
+				scr_ObjectInteraction(hotdog);
+			
+			}
         }
     }
 }

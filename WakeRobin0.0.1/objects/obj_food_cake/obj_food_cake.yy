@@ -32,10 +32,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_food_cake",
-    "path":"sprites/spr_food_cake/spr_food_cake.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

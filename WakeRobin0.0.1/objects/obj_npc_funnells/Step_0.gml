@@ -52,6 +52,14 @@ if (player != noone) {
 					npcName = "Fun Nell";
 				}
             }
+			
+			//test to see if stand can activate cake object
+			var cake = instance_find(obj_food_cake, 0);
+			
+			if (cake != noone) {
+				scr_ObjectInteraction(cake);
+			
+			}
         }
     }
 }
