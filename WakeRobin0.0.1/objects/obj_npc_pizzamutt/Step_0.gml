@@ -53,6 +53,14 @@ if (player != noone) {
 					 npcName = "";
 				}
             }
+			
+			//test to see if stand can activate cake object
+			var pizza = instance_find(obj_food_pizza, 0);
+			
+			if (pizza != noone) {
+				scr_ObjectInteraction(pizza);
+			
+			}
         }
     }
 }

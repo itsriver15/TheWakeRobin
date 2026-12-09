@@ -1,4 +1,4 @@
-if (global.Quest1Complete && global.Quest2Complete && global.Quest3Complete && global.Quest4Complete) {
+if (global.Quest1Complete && global.Quest2Complete && global.Quest3Complete) {
 	global.AllQuestsComplete = true;
 }
 

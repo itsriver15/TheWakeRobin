@@ -52,6 +52,14 @@ if (player != noone) {
 					npcName = "You";
 				}
             }
+			
+			//test to see if stand can activate cake object
+			var snowcone = instance_find(obj_food_snow_cone, 0);
+			
+			if (snowcone != noone) {
+				scr_ObjectInteraction(snowcone);
+			
+			}
         }
     }
 }

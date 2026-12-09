@@ -7,7 +7,7 @@ if(!puzzle_solved && array_length(player_sequence) == array_length(solution)){
 		//Shows you completed the puzzle and turns rthe puzzle to solved
 		show_message("You have completed puzzle 1!");
 		puzzle_solved = true;
-		global.Quest1Complete = true;
+		global.Quest3Complete = true;
 	} else {
 		//If the puzzle is not solved and your order of food does NOT match the solution
 		show_message("Thats not My order, DO IT AGAIN!");

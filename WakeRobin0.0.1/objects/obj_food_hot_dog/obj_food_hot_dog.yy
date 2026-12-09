@@ -32,10 +32,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_food_hot_dog",
-    "path":"sprites/spr_food_hot_dog/spr_food_hot_dog.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }
