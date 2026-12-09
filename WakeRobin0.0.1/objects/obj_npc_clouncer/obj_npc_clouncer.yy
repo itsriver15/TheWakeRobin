@@ -40,8 +40,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_npc_test",
-    "path":"sprites/spr_npc_test/spr_npc_test.yy",
+    "name":"spr_clouncer",
+    "path":"sprites/spr_clouncer/spr_clouncer.yy",
   },
   "spriteMaskId":null,
   "visible":true,

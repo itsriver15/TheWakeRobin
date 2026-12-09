@@ -15,12 +15,18 @@ dialogue = [
 	"Unless you somehow find my 5 lost rings on the pier, I ain't movin' punk.",
 	"Did you just say ugh?",
 	"..."
-	],
+	]	
+];
+
+badDialogue = [
 	[
 	"Honk your nose for me.",
 	"Do you wanna get punched?",
 	"..."
-	],
+	]
+]
+
+collectedRingDialogue = [
 	[
 	"I have all your rings. Let me through!",
 	"Man, I didn't think you'd actually go do it... Sigh...",
@@ -29,7 +35,24 @@ dialogue = [
 	"Especially because of people like you...",
 	"You're the worst."
 	]
-];
+]
+
+completionDialogue = [
+	[
+	"There! I put 'em on there!",
+	"...Oh boy.",
+	"Look, kid. The B.L.U.H. Carnival is closed.",
+	"They have me out here to DETER people like you.",
+	"So you still can't go in.",
+	"WHAT?!",
+	"I know, it' sucks.",
+	"Tell ya what.",
+	"Here's an Egg for your troubles.",
+	"...That's the whole reason I was going in there.",
+	"Sigh... if you had just SAID that.",
+	"You hear him grumble something as you walk away."
+	]
+]
 
 dialogueIndex = 0;
 dialogueNumber = 0;

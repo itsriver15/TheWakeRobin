@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_npc_test",
-    "path":"sprites/spr_npc_test/spr_npc_test.yy",
+    "name":"spr_shadydude",
+    "path":"sprites/spr_shadydude/spr_shadydude.yy",
   },
   "spriteMaskId":null,
   "visible":true,

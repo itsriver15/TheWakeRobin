@@ -36,7 +36,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.0.27",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"WakeRobin0.0.1",
   "resources":[
@@ -141,6 +141,7 @@
     {"id":{"name":"spr_carniebooth_behind","path":"sprites/spr_carniebooth_behind/spr_carniebooth_behind.yy",},},
     {"id":{"name":"spr_circus_tent_open","path":"sprites/spr_circus_tent_open/spr_circus_tent_open.yy",},},
     {"id":{"name":"spr_circus_tent","path":"sprites/spr_circus_tent/spr_circus_tent.yy",},},
+    {"id":{"name":"spr_clouncer","path":"sprites/spr_clouncer/spr_clouncer.yy",},},
     {"id":{"name":"spr_corndog","path":"sprites/spr_corndog/spr_corndog.yy",},},
     {"id":{"name":"spr_correct","path":"sprites/spr_correct/spr_correct.yy",},},
     {"id":{"name":"spr_empty","path":"sprites/spr_empty/spr_empty.yy",},},
@@ -193,6 +194,8 @@
     {"id":{"name":"spr_ringStand","path":"sprites/spr_ringStand/spr_ringStand.yy",},},
     {"id":{"name":"spr_ropechain_end","path":"sprites/spr_ropechain_end/spr_ropechain_end.yy",},},
     {"id":{"name":"spr_ropechain","path":"sprites/spr_ropechain/spr_ropechain.yy",},},
+    {"id":{"name":"spr_shadydude","path":"sprites/spr_shadydude/spr_shadydude.yy",},},
+    {"id":{"name":"spr_stocksnote","path":"sprites/spr_stocksnote/spr_stocksnote.yy",},},
     {"id":{"name":"spr_temp_tilemap","path":"sprites/spr_temp_tilemap/spr_temp_tilemap.yy",},},
     {"id":{"name":"spr_test_bg","path":"sprites/spr_test_bg/spr_test_bg.yy",},},
     {"id":{"name":"spr_test_npc","path":"sprites/spr_test_npc/spr_test_npc.yy",},},
